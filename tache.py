@@ -12,3 +12,9 @@ class Tache :
     def ecrire(self):
         with open(self.fichier, "w") as f:
             json.dump(self.Tache, f, indent = 4)
+
+    def ajouter_tache(self):
+        titre = input("Entrez la tache à ajouter:")
+        self.Tache.append(titre)
+        self.ecrire()
+        print("Tache ajoutée")
