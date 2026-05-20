@@ -36,3 +36,28 @@ class Tache :
         else:
             self.Tache.pop(suppression -1)
             self.ecrire()
+
+
+    def menu(self):
+        while True:
+            print("""BIENVENUE SUR LE GESTIONNAIRE DE TACHE
+                  1-ajouter une tache
+                  2-suprrimer une tache
+                  3-afficher les taches
+                  4-Quitter""")
+            
+            choix = input("choix:")
+            if choix =="1":
+                self.ajouter_tache()
+            elif choix =="2":
+                self.supprimer_tache()
+            elif choix =="3":
+                self.afficher_les_taches()
+            elif choix =="4":
+                print("au revoir")
+                break
+            else:
+                print("choix invalide")
+
+tachess = Tache()
+tachess.menu()
