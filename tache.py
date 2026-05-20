@@ -26,3 +26,13 @@ class Tache :
             print("LISTE DES TACHES")
             for i, t in enumerate(self.Tache):
                 print(f"{i+1} - {t}")
+
+    def supprimer_tache(self):
+        self.afficher_les_taches()
+        suppression = int(input("Numéro de la tache à supprimer:"))
+        if suppression > len(self.Tache):
+            print("entrez un numero valide")
+
+        else:
+            self.Tache.pop(suppression -1)
+            self.ecrire()
