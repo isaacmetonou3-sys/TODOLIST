@@ -18,3 +18,11 @@ class Tache :
         self.Tache.append(titre)
         self.ecrire()
         print("Tache ajoutée")
+
+    def afficher_les_taches(self):
+        if not self.Tache:
+            print("aucune tache")
+        else:
+            print("LISTE DES TACHES")
+            for i, t in enumerate(self.Tache):
+                print(f"{i+1} - {t}")
